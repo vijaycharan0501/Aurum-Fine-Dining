@@ -1,0 +1,127 @@
+/**
+ * AURUM FINE DINING - Light Luxury Motion & Animation System
+ */
+
+/* ==========================================================================
+   Scroll Reveal Base States
+   ========================================================================== */
+.reveal-fade-up {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-fade-up.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-fade-in {
+  opacity: 0;
+  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity;
+}
+
+.reveal-fade-in.revealed {
+  opacity: 1;
+}
+
+.reveal-scale {
+  opacity: 0;
+  transform: scale(0.96);
+  transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-scale.revealed {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Stagger Delays */
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+.delay-400 { transition-delay: 400ms; }
+.delay-500 { transition-delay: 500ms; }
+
+/* ==========================================================================
+   Hero Stagger Entrance
+   ========================================================================== */
+.hero-stagger-1 {
+  opacity: 0;
+  transform: translateY(16px);
+  animation: heroReveal 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards 0.15s;
+}
+
+.hero-stagger-2 {
+  opacity: 0;
+  transform: translateY(24px);
+  animation: heroReveal 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards 0.35s;
+}
+
+.hero-stagger-3 {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: heroReveal 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards 0.55s;
+}
+
+.hero-stagger-4 {
+  opacity: 0;
+  transform: translateY(16px);
+  animation: heroReveal 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards 0.75s;
+}
+
+@keyframes heroReveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================================================
+   Light Shimmer Loading Skeleton
+   ========================================================================== */
+.img-skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-bg-surface) 0%,
+    var(--color-bg-primary) 50%,
+    var(--color-bg-surface) 100%
+  );
+  background-size: 200% 100%;
+  animation: skeletonShimmer 1.8s infinite;
+}
+
+@keyframes skeletonShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ==========================================================================
+   Reduced Motion Accessibility Media Query
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  
+  .reveal-fade-up,
+  .reveal-fade-in,
+  .reveal-scale,
+  .hero-stagger-1,
+  .hero-stagger-2,
+  .hero-stagger-3,
+  .hero-stagger-4 {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

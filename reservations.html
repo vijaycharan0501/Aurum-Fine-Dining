@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Table Reservations — AURUM FINE DINING</title>
+  <meta name="description" content="Reserve your table at Aurum Fine Dining. Enjoy candlelight, rare vintage pairings, and Michelin-inspired haute cuisine." />
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. NAVBAR
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="navbar-container">
+      
+      <a href="index.html" class="brand-logo" aria-label="Aurum Fine Dining">
+        <div class="brand-logo-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2C11.5 5 9 8 6 9C9 10 11.5 13 12 16C12.5 13 15 10 18 9C15 8 12.5 5 12 2Z" fill="#B58A38"/>
+            <path d="M12 16C11 18 10 20 8 21C10 21.5 11 22 12 22C13 22 14 21.5 16 21C14 20 13 18 12 16Z" fill="#B58A38" opacity="0.7"/>
+          </svg>
+        </div>
+        <span class="brand-logo-text">AURUM</span>
+        <span class="brand-logo-sub">FINE DINING</span>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="menu.html" class="nav-link">Menu</a></li>
+          <li><a href="about.html" class="nav-link">Our Story</a></li>
+          <li><a href="index.html#experience" class="nav-link">Experience</a></li>
+          <li><a href="reservations.html" class="nav-link active">Reservations</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="reservations.html" class="btn-gold">
+        Reserve a Table
+      </a>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+    <ul class="mobile-nav-links">
+      <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+      <li><a href="menu.html" class="mobile-nav-link">Menu</a></li>
+      <li><a href="about.html" class="mobile-nav-link">Our Story</a></li>
+      <li><a href="index.html#experience" class="mobile-nav-link">Experience</a></li>
+      <li><a href="reservations.html" class="mobile-nav-link active">Reservations</a></li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <div class="mobile-nav-actions">
+      <a href="reservations.html" class="btn-gold" style="text-align: center;">Reserve a Table</a>
+      <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="btn-outline" style="text-align: center;">WhatsApp Concierge</a>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       2. PAGE HEADER
+       ========================================================================= -->
+  <section style="background-color: #FFFFFF; padding: 4rem 0 2rem; border-bottom: 1px solid var(--color-border-light);">
+    <div class="container text-center">
+      <span class="eyebrow-dash">YOUR TABLE AWAITS</span>
+      <h1 class="section-heading" style="margin-top: 0.5rem;">
+        TABLE <span class="text-gold">RESERVATIONS</span>
+      </h1>
+      <p style="max-width: 600px; margin: 1rem auto 0; font-size: 0.95rem;">
+        Whether celebrating life's greatest milestones or savoring an intimate candlelit dinner, we tailor every detail to perfection.
+      </p>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       3. RESERVATION SPLIT SECTION
+       ========================================================================= -->
+  <section class="reservation-section" style="border-top: none;">
+    <div class="container">
+      <div class="reservation-grid">
+        
+        <!-- Left Photo Frame -->
+        <div class="reservation-photo-frame">
+          <img 
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" 
+            alt="Aurum Dining Room Table" 
+          />
+        </div>
+
+        <!-- Right Form Pane -->
+        <div class="reservation-form-pane">
+          <span class="eyebrow-dash">RESERVATIONS</span>
+          <h2 class="reservation-title">
+            YOUR TABLE<br />
+            <span class="text-gold">IS WAITING</span>
+          </h2>
+          <p class="reservation-desc">
+            Book now and enjoy an unforgettable dining experience.
+          </p>
+
+          <!-- Single-line Horizontal Filter Bar -->
+          <form id="reservation-full-form" onsubmit="event.preventDefault(); alert('Reservation submitted successfully! Our concierge will confirm via SMS and email.');">
+            <div class="res-bar-container">
+              
+              <div class="res-bar-field">
+                <label class="res-bar-label">DATE</label>
+                <input type="date" class="res-bar-input" value="2025-05-20" required />
+              </div>
+
+              <div class="res-bar-field">
+                <label class="res-bar-label">TIME</label>
+                <select class="res-bar-select">
+                  <option>7:30 PM</option>
+                  <option>8:00 PM</option>
+                  <option>8:30 PM</option>
+                  <option>9:00 PM</option>
+                </select>
+              </div>
+
+              <div class="res-bar-field">
+                <label class="res-bar-label">GUESTS</label>
+                <select class="res-bar-select">
+                  <option>2 People</option>
+                  <option>4 People</option>
+                  <option>6 People</option>
+                  <option>8+ People</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn-gold" style="height: 42px;">RESERVE TABLE</button>
+            </div>
+
+            <!-- Full-width WhatsApp Button -->
+            <a href="https://wa.me/919876543210?text=Hi%2C%20I%20would%20like%20to%20reserve%20a%20table%20at%20Aurum" target="_blank" rel="noopener" class="btn-whatsapp-full">
+              <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+              <span>RESERVE VIA WHATSAPP</span>
+            </a>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       4. DINING POLICIES STRIP
+       ========================================================================= -->
+  <section class="section" style="background-color: var(--color-bg-secondary); border-top: 1px solid var(--color-border-light);">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2.5rem;">
+        
+        <div>
+          <h4 style="font-family: var(--font-serif); font-size: 1.25rem; margin-bottom: 0.5rem;">Dress Code</h4>
+          <p style="font-size: 0.875rem;">Elegant smart casual. We kindly request guests refrain from athletic wear, flip-flops, or beach attire.</p>
+        </div>
+
+        <div>
+          <h4 style="font-family: var(--font-serif); font-size: 1.25rem; margin-bottom: 0.5rem;">Grace Period</h4>
+          <p style="font-size: 0.875rem;">Tables are held for 20 minutes past booking time before release. Please notify concierge of delays.</p>
+        </div>
+
+        <div>
+          <h4 style="font-family: var(--font-serif); font-size: 1.25rem; margin-bottom: 0.5rem;">Private Banquets</h4>
+          <p style="font-size: 0.875rem;">For groups exceeding 12 guests or Private Salon celebrations, please contact our events team on WhatsApp.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       5. FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        
+        <div class="footer-logo-wrap">
+          <div class="brand-logo-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2C11.5 5 9 8 6 9C9 10 11.5 13 12 16C12.5 13 15 10 18 9C15 8 12.5 5 12 2Z" fill="#B58A38"/>
+            </svg>
+          </div>
+          <span class="brand-logo-text" style="font-size: 1.2rem; margin-top: 4px;">AURUM</span>
+          <span class="brand-logo-sub">FINE DINING</span>
+
+          <p class="footer-tagline">
+            GOOD FOOD.<br />
+            GOOD MOOD.<br />
+            GREAT MEMORIES.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-header">QUICK LINKS</h4>
+          <div class="footer-links-grid">
+            <ul class="footer-menu-list">
+              <li><a href="index.html" class="footer-menu-link">Home</a></li>
+              <li><a href="menu.html" class="footer-menu-link">Menu</a></li>
+              <li><a href="about.html" class="footer-menu-link">Our Story</a></li>
+              <li><a href="index.html#experience" class="footer-menu-link">Experience</a></li>
+            </ul>
+            <ul class="footer-menu-list">
+              <li><a href="reservations.html" class="footer-menu-link">Reservations</a></li>
+              <li><a href="contact.html" class="footer-menu-link">Contact</a></li>
+              <li><a href="index.html#gallery" class="footer-menu-link">Gallery</a></li>
+              <li><a href="reservations.html" class="footer-menu-link">Events</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-newsletter-wrap">
+          <h4 class="footer-col-header">NEWSLETTER</h4>
+          <p>Subscribe for updates & exclusive offers.</p>
+          <form class="newsletter-form-row" onsubmit="event.preventDefault(); alert('Subscribed to Aurum Chronicle.');">
+            <input type="email" class="newsletter-input" placeholder="Enter your email" required />
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe">&#8594;</button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom-row">
+        &copy; 2025 Aurum Fine Dining. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Action Bar (Smartphones) -->
+  <nav class="mobile-bottom-bar" aria-label="Quick Actions">
+    <div class="mobile-bottom-bar-inner">
+      <a href="index.html" class="mobile-bottom-btn">
+        <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        <span>Home</span>
+      </a>
+      <a href="menu.html" class="mobile-bottom-btn">
+        <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+        <span>Menu</span>
+      </a>
+      <a href="reservations.html" class="mobile-bottom-btn btn-gold-mobile active">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+        <span>Reserve</span>
+      </a>
+      <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="mobile-bottom-btn">
+        <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </nav>
+
+  <a href="#" class="scroll-top-btn" aria-label="Scroll to top">&#8593;</a>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

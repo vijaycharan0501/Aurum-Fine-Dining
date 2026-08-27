@@ -1,0 +1,933 @@
+/**
+ * AURUM FINE DINING - Prototype Pages & Sections Styling
+ */
+
+/* ==========================================================================
+   1. Signature Creations (Editorial Intro + 4-Dish Grid)
+   ========================================================================== */
+.signature-section {
+  background-color: #FFFFFF;
+  padding: 5rem 0;
+}
+
+.signature-layout-grid {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: clamp(2rem, 3.5vw, 3.5rem);
+  align-items: flex-start;
+}
+
+.signature-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 260px;
+}
+
+.signature-eyebrow {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  line-height: 1;
+}
+
+.signature-title {
+  font-family: var(--font-serif);
+  font-size: 2.25rem;
+  letter-spacing: 0.04em;
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: var(--color-text-primary);
+  margin-bottom: 1rem;
+}
+
+.signature-desc {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin-bottom: 1.75rem;
+}
+
+/* 4 Dishes Horizontal Grid */
+.signature-cards-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+
+.signature-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+  position: relative;
+  height: 100%;
+}
+
+.signature-card-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1/1;
+  background-color: var(--color-bg-surface);
+  overflow: hidden;
+  margin-bottom: 0.85rem;
+  border-radius: var(--radius-xs);
+}
+
+.signature-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.signature-card:hover .signature-card-media img {
+  transform: scale(1.06);
+}
+
+.signature-card-num {
+  position: absolute;
+  top: 0.65rem;
+  left: 0.65rem;
+  font-family: var(--font-serif);
+  font-size: 0.9rem;
+  color: var(--color-text-primary);
+  font-weight: 600;
+  z-index: 2;
+}
+
+.signature-card-name {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  text-transform: capitalize;
+  color: var(--color-text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.signature-card-desc {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+  margin-bottom: 0.75rem;
+  min-height: 32px;
+  flex-grow: 1;
+}
+
+.signature-card-footer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.signature-card-price {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+@media (max-width: 1100px) {
+  .signature-layout-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .signature-intro {
+    max-width: 100%;
+  }
+  .signature-cards-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 580px) {
+  .signature-cards-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   Menu Catalog & Category Navigation Bar
+   ========================================================================== */
+.menu-categories-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1rem, 2vw, 2.25rem);
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--color-border);
+  padding: 0.5rem 0 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.menu-category-btn {
+  background: transparent;
+  border: none;
+  color: #7A756D;
+  padding: 0.5rem 0.25rem;
+  font-family: var(--font-sans);
+  font-size: 0.775rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  position: relative;
+  transition: color var(--transition-fast);
+  user-select: none;
+}
+
+.menu-category-btn::after {
+  content: '';
+  position: absolute;
+  bottom: -1.25rem;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: var(--color-accent);
+  transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.menu-category-btn:hover {
+  color: var(--color-accent);
+}
+
+.menu-category-btn:hover::after {
+  width: 100%;
+}
+
+.menu-category-btn.active {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.menu-category-btn.active::after {
+  width: 100%;
+  background-color: var(--color-accent);
+}
+
+@media (max-width: 960px) {
+  .menu-categories-nav {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 1rem;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .menu-categories-nav::-webkit-scrollbar {
+    display: none;
+  }
+  .menu-category-btn {
+    padding: 0.5rem 0.75rem;
+    flex-shrink: 0;
+  }
+  .menu-category-btn::after {
+    bottom: -1rem;
+  }
+}
+
+/* Dietary filter chips */
+.diet-filter-chip.active {
+  border-color: var(--color-accent) !important;
+  color: var(--color-accent) !important;
+  background-color: rgba(181, 138, 56, 0.08) !important;
+}
+
+#menu-search:focus {
+  border-color: var(--color-accent) !important;
+  box-shadow: 0 0 0 2px rgba(181, 138, 56, 0.15) !important;
+}
+
+.menu-empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 4rem 1.5rem;
+  background-color: var(--color-bg-secondary);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-xs);
+  width: 100%;
+}
+
+.menu-empty-title {
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  color: var(--color-text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.menu-empty-desc {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+/* ==========================================================================
+   2. Table Reservations (Split Layout with Horizontal Filter Bar)
+   ========================================================================== */
+.reservation-section {
+  background-color: #FFFFFF;
+  border-top: 1px solid var(--color-border-light);
+  border-bottom: 1px solid var(--color-border-light);
+  padding: 5rem 0;
+}
+
+.reservation-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: clamp(2.5rem, 4vw, 4rem);
+  align-items: center;
+}
+
+.reservation-photo-frame {
+  width: 100%;
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border-radius: var(--radius-xs);
+}
+
+.reservation-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.reservation-form-pane {
+  display: flex;
+  flex-direction: column;
+}
+
+.reservation-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  line-height: 1.08;
+  text-transform: uppercase;
+  color: var(--color-text-primary);
+  margin-bottom: 0.75rem;
+}
+
+.reservation-desc {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 1.75rem;
+  max-width: 460px;
+}
+
+/* Prototype Horizontal Filter Bar */
+.res-bar-container {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+  background-color: #FFFFFF;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.res-bar-field {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 110px;
+}
+
+.res-bar-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-text-primary);
+  margin-bottom: 0.35rem;
+}
+
+.res-bar-input,
+.res-bar-select {
+  width: 100%;
+  height: 40px;
+  padding: 0 0.65rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  color: var(--color-text-primary);
+  background-color: #FFFFFF;
+  outline: none;
+}
+
+.res-bar-input:focus,
+.res-bar-select:focus {
+  border-color: var(--color-accent);
+}
+
+.btn-whatsapp-full {
+  width: 100%;
+  background-color: #FFFFFF;
+  border: 1px solid var(--color-border);
+  color: var(--color-accent);
+  font-family: var(--font-sans);
+  font-size: 0.725rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.75rem;
+  border-radius: var(--radius-xs);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.btn-whatsapp-full:hover {
+  border-color: var(--color-accent);
+  background-color: rgba(181, 138, 56, 0.04);
+}
+
+.btn-whatsapp-full svg {
+  width: 16px;
+  height: 16px;
+  stroke: var(--color-accent);
+  fill: none;
+}
+
+@media (max-width: 900px) {
+  .reservation-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .res-bar-container {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.85rem;
+  }
+  .res-bar-field {
+    width: 100%;
+    min-width: 100%;
+  }
+  .res-bar-container .btn-gold {
+    width: 100%;
+    margin-top: 0.25rem;
+  }
+}
+
+/* ==========================================================================
+   3. Our Story (3-Part Composition: Text, Chef with Play Button, Sketch)
+   ========================================================================== */
+.story-section {
+  background-color: #FFFFFF;
+  padding: 5rem 0;
+}
+
+.story-triptych-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.story-text-pane {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.story-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  line-height: 1.08;
+  text-transform: uppercase;
+  color: var(--color-text-primary);
+  margin-bottom: 1rem;
+}
+
+.story-desc {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  max-width: 380px;
+}
+
+.story-chef-pane,
+.story-sketch-pane {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+  border-radius: var(--radius-xs);
+}
+
+.story-chef-pane img,
+.story-sketch-pane img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.chef-play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.95);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: transform var(--transition-fast);
+}
+
+.chef-play-btn:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.chef-play-btn svg {
+  width: 16px;
+  height: 16px;
+  fill: var(--color-text-primary);
+  margin-left: 2px;
+}
+
+@media (max-width: 960px) {
+  .story-triptych-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+/* ==========================================================================
+   4. What Our Guests Say & Gallery
+   ========================================================================== */
+.reviews-gallery-section {
+  background-color: #FFFFFF;
+  border-top: 1px solid var(--color-border-light);
+  border-bottom: 1px solid var(--color-border-light);
+  padding: 5rem 0;
+}
+
+.reviews-gallery-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.reviews-pane {
+  display: flex;
+  flex-direction: column;
+}
+
+.reviews-quote-icon {
+  font-family: var(--font-serif);
+  font-size: 2.75rem;
+  line-height: 1;
+  color: var(--color-text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.reviews-quote-text {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+  margin-bottom: 1.25rem;
+}
+
+.reviews-stars {
+  color: var(--color-accent);
+  font-size: 1rem;
+  letter-spacing: 0.15em;
+  margin-bottom: 0.5rem;
+}
+
+.reviews-author {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 2rem;
+}
+
+.reviews-controls {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.reviews-counter {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+.reviews-nav-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--color-text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.reviews-nav-btn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+/* 4 Gallery Images Row */
+.gallery-strip-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.gallery-strip-item {
+  width: 100%;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  background-color: var(--color-bg-surface);
+  border-radius: var(--radius-xs);
+}
+
+.gallery-strip-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.gallery-strip-item:hover img {
+  transform: scale(1.06);
+}
+
+@media (max-width: 1024px) {
+  .reviews-gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .gallery-strip-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ==========================================================================
+   5. Find Us, Map & Connect With Us
+   ========================================================================== */
+.contact-section {
+  background-color: #FFFFFF;
+  padding: 5rem 0;
+}
+
+.contact-3col-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.contact-info-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.contact-info-title {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.contact-info-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+.contact-info-row svg {
+  width: 16px;
+  height: 16px;
+  stroke: var(--color-accent);
+  fill: none;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.contact-map-col {
+  width: 100%;
+  aspect-ratio: 16/10;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.contact-map-col iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.contact-connect-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.contact-social-row {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin: 1.25rem 0 1.75rem;
+}
+
+.contact-connect-btn {
+  width: 100%;
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+/* ==========================================================================
+   6. Long-Form Sections: Terroir Ingredients & Philosophy
+   ========================================================================== */
+.philosophy-section {
+  background-color: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-border-light);
+  border-bottom: 1px solid var(--color-border-light);
+  padding: 5.5rem 0;
+}
+
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+  margin-top: 3rem;
+}
+
+.ingredient-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  padding: 2rem;
+  transition: all var(--transition-fast);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+}
+
+.ingredient-card:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(181, 138, 56, 0.12);
+}
+
+.ingredient-card-name {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  color: var(--color-text-primary);
+  margin-bottom: 0.35rem;
+}
+
+.ingredient-card-origin {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 0.75rem;
+}
+
+.ingredient-card-note {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .philosophy-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .philosophy-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   7. Long-Form Sections: Private Dining & Bespoke Salons
+   ========================================================================== */
+.private-dining-section {
+  background-color: #FFFFFF;
+  padding: 5.5rem 0;
+}
+
+.private-dining-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.private-room-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+  transition: all var(--transition-base);
+}
+
+.private-room-card:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+.private-room-media {
+  width: 100%;
+  aspect-ratio: 16/10;
+  overflow: hidden;
+}
+
+.private-room-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.private-room-card:hover .private-room-media img {
+  transform: scale(1.06);
+}
+
+.private-room-body {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.private-room-title {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  color: var(--color-text-primary);
+  margin-bottom: 0.35rem;
+}
+
+.private-room-capacity {
+  font-size: 0.725rem;
+  letter-spacing: 0.14em;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 0.75rem;
+}
+
+.private-room-desc {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
+@media (max-width: 900px) {
+  .private-dining-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   8. Interactive FAQ Accordion
+   ========================================================================== */
+.faq-section {
+  background-color: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-border-light);
+  border-bottom: 1px solid var(--color-border-light);
+  padding: 5.5rem 0;
+}
+
+.faq-accordion-wrap {
+  max-width: 860px;
+  margin: 3rem auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.faq-item {
+  background-color: #FFFFFF;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+  transition: border-color var(--transition-fast);
+}
+
+.faq-item.active {
+  border-color: var(--color-accent);
+}
+
+.faq-question-btn {
+  width: 100%;
+  padding: 1.25rem 1.5rem;
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  color: var(--color-text-primary);
+  cursor: pointer;
+}
+
+.faq-icon {
+  font-family: var(--font-sans);
+  font-size: 1.25rem;
+  color: var(--color-accent);
+  transition: transform var(--transition-fast);
+}
+
+.faq-item.active .faq-icon {
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease, padding 0.35s ease;
+  padding: 0 1.5rem;
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 200px;
+  padding-bottom: 1.25rem;
+}
+
+@media (max-width: 960px) {
+  .contact-3col-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}

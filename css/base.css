@@ -1,0 +1,210 @@
+/**
+ * AURUM FINE DINING - Prototype Base Styles & Typography
+ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  overflow-x: hidden;
+}
+
+/* Typography Hierarchy */
+h1, h2, h3, h4, h5, h6,
+.font-serif {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  color: var(--color-text-primary);
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+h1, .hero-heading {
+  font-size: clamp(3rem, 5.8vw, 4.85rem);
+  letter-spacing: 0.02em;
+  line-height: 1.05;
+}
+
+h2, .section-heading {
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  letter-spacing: 0.04em;
+  line-height: 1.12;
+}
+
+h3 {
+  font-size: 1.45rem;
+}
+
+p {
+  color: var(--color-text-secondary);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+.text-gold {
+  color: var(--color-accent) !important;
+}
+
+/* Prototype Dash Eyebrow */
+.eyebrow-dash {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-sans);
+  font-size: 0.725rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 0.85rem;
+}
+
+.eyebrow-dash::before {
+  content: '—';
+  color: var(--color-accent);
+}
+
+/* Prototype Buttons */
+.btn-gold {
+  background-color: var(--color-accent);
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.85rem 1.75rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--color-accent);
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all var(--transition-fast);
+}
+
+.btn-gold:hover {
+  background-color: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+}
+
+.btn-outline {
+  background-color: #FFFFFF;
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.85rem 1.75rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--color-border);
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all var(--transition-fast);
+}
+
+.btn-outline:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+/* Dietary Dot Indicators */
+.diet-dot {
+  width: 14px;
+  height: 14px;
+  border: 1.5px solid var(--color-border);
+  border-radius: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.diet-dot.veg {
+  border-color: var(--color-veg);
+}
+.diet-dot.veg::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  background-color: var(--color-veg);
+  border-radius: 50%;
+}
+
+.diet-dot.non-veg {
+  border-color: var(--color-nonveg);
+}
+.diet-dot.non-veg::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  background-color: var(--color-nonveg);
+  border-radius: 50%;
+}
+
+/* Section Containers */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1.25rem, 4vw, 2.5rem);
+  padding-right: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.section {
+  padding-top: clamp(4rem, 6vw, 6.5rem);
+  padding-bottom: clamp(4rem, 6vw, 6.5rem);
+  position: relative;
+}
+
+.text-center { text-align: center; }
+
+/* Global Scroll To Top Button */
+.scroll-top-btn {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  color: #FFFFFF;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(181, 138, 56, 0.35);
+  transition: all var(--transition-fast);
+  z-index: 100;
+  text-decoration: none;
+}
+
+.scroll-top-btn:hover {
+  background-color: var(--color-accent-hover);
+  transform: translateY(-3px);
+}

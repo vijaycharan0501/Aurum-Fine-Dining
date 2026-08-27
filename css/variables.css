@@ -1,0 +1,63 @@
+/**
+ * AURUM FINE DINING - Exact Light Prototype Color Palette & Variables
+ */
+
+:root {
+  /* Colors strictly matching the prototype */
+  --color-bg-primary: #FFFFFF;
+  --color-bg-secondary: #FAFAF8;
+  --color-bg-ivory: #F7F5F0;
+  --color-bg-card: #FFFFFF;
+  --color-bg-surface: #F4F2EB;
+  
+  --color-text-primary: #1A1A1A;
+  --color-text-secondary: #5A5751;
+  --color-text-muted: #8C887F;
+  --color-text-light: #A39F96;
+
+  /* Prototype Gold */
+  --color-accent: #B58A38;
+  --color-accent-hover: #9E742A;
+  --color-accent-gold: #B58A38;
+  --color-accent-light: #C9A45C;
+  --color-accent-subtle: rgba(181, 138, 56, 0.08);
+
+  /* Clean Delicate Borders */
+  --color-border: #E5E1D8;
+  --color-border-light: #EFECE6;
+  --color-border-accent: rgba(181, 138, 56, 0.35);
+
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+  --color-veg: #388E3C;
+  --color-nonveg: #D32F2F;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4.5rem;
+  --space-4xl: 6rem;
+
+  /* Geometry - Clean and sharp with subtle 2-4px radius */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 280ms ease;
+  --transition-smooth: 450ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Sizing */
+  --container-max: 1240px;
+  --navbar-height: 86px;
+}

@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURUM FINE DINING — Where Flavor Becomes Art</title>
+  <meta name="description" content="Experience avant-garde luxury gastronomy at Aurum Fine Dining. A culinary sanctuary of passion, seasonal terroirs, and unforgettable moments." />
+  
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. NAVBAR
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="navbar-container">
+      
+      <!-- Brand Logo with Floral Mark -->
+      <a href="index.html" class="brand-logo" aria-label="Aurum Fine Dining">
+        <div class="brand-logo-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2C11.5 5 9 8 6 9C9 10 11.5 13 12 16C12.5 13 15 10 18 9C15 8 12.5 5 12 2Z" fill="#B58A38"/>
+            <path d="M12 16C11 18 10 20 8 21C10 21.5 11 22 12 22C13 22 14 21.5 16 21C14 20 13 18 12 16Z" fill="#B58A38" opacity="0.7"/>
+          </svg>
+        </div>
+        <span class="brand-logo-text">AURUM</span>
+        <span class="brand-logo-sub">FINE DINING</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="menu.html" class="nav-link">Menu</a></li>
+          <li><a href="about.html" class="nav-link">Our Story</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="reservations.html" class="nav-link">Reservations</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right CTA -->
+      <a href="reservations.html" class="btn-gold">
+        Reserve a Table
+      </a>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+    <ul class="mobile-nav-links">
+      <li><a href="index.html" class="mobile-nav-link active">Home</a></li>
+      <li><a href="menu.html" class="mobile-nav-link">Menu</a></li>
+      <li><a href="about.html" class="mobile-nav-link">Our Story</a></li>
+      <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+      <li><a href="reservations.html" class="mobile-nav-link">Reservations</a></li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <div class="mobile-nav-actions">
+      <a href="reservations.html" class="btn-gold" style="text-align: center;">Reserve a Table</a>
+      <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="btn-outline" style="text-align: center;">WhatsApp Concierge</a>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       2. HERO SECTION (STRETCHED SCREEN BACKGROUND IMAGERY)
+       ========================================================================= -->
+  <section class="hero-section">
+    <!-- Subtle Botanical Vector Art Background -->
+    <svg class="hero-botanical-art" viewBox="0 0 360 480" fill="none">
+      <path d="M-40 420C70 340 140 200 90 40" stroke="#B58A38" stroke-width="1" stroke-dasharray="3 3" opacity="0.35"/>
+      <path d="M-20 300C50 230 180 190 250 80" stroke="#B58A38" stroke-width="1.2" opacity="0.4"/>
+      <circle cx="250" cy="80" r="3" fill="#B58A38" opacity="0.6"/>
+    </svg>
+
+    <div class="container">
+      <div class="hero-grid">
+        
+        <!-- Left Editorial Text -->
+        <div class="hero-content">
+          <span class="eyebrow-dash">WELCOME TO AURUM</span>
+          
+          <h1 class="hero-title">
+            WHERE<br />
+            FLAVOR<br />
+            <span class="text-gold">BECOMES ART</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            A culinary journey of passion, tradition and unforgettable moments. Experience timeless artisanal gastronomy crafted with rare ingredients.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="menu.html" class="btn-gold">Explore Menu</a>
+            <a href="reservations.html" class="btn-outline">Reserve a Table</a>
+          </div>
+
+          <!-- Mouse Scroll Indicator -->
+          <a href="#experience" class="hero-scroll-indicator">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="2" width="14" height="20" rx="7"></rect>
+              <line x1="12" y1="6" x2="12" y2="10"></line>
+            </svg>
+            <span>SCROLL TO DISCOVER</span>
+          </a>
+        </div>
+
+        <!-- Right Plated Dish & Social Pill -->
+        <div class="hero-image-wrap">
+          <img 
+            src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=85" 
+            alt="Artisanal Haute Gastronomy Plated Salmon Dish"
+            class="hero-dish-img"
+          />
+
+          <!-- Floating Vertical Social Pill -->
+          <div class="hero-social-pill">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-circle-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="social-circle-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://tripadvisor.com" target="_blank" rel="noopener" class="social-circle-btn" aria-label="TripAdvisor">
+              <svg viewBox="0 0 24 24"><path d="M12 4.5C6.75 4.5 2.5 8.75 2.5 14c0 2.76 1.12 5.26 2.93 7.07l.07.07 1.5-1.5-.07-.07C5.46 18.1 4.5 16.15 4.5 14c0-4.14 3.36-7.5 7.5-7.5s7.5 3.36 7.5 7.5c0 2.15-.96 4.1-2.43 5.57l-.07.07 1.5 1.5.07-.07C20.38 19.26 21.5 16.76 21.5 14c0-5.25-4.25-9.5-9.5-9.5z"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       3. THE AURUM EXPERIENCE (3 PILLARS)
+       ========================================================================= -->
+  <section class="experience-section" id="experience">
+    <div class="container">
+      
+      <div class="experience-title-wrap">
+        <h2 class="experience-main-title">
+          THE <span class="text-gold">AURUM</span> EXPERIENCE
+        </h2>
+      </div>
+
+      <div class="experience-grid">
+        
+        <!-- Pillar 1: Discover -->
+        <div class="experience-item">
+          <div class="experience-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2L15 8L21 9L17 14L18 20L12 17L6 20L7 14L3 9L9 8L12 2Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="experience-item-title">DISCOVER</h3>
+          <p class="experience-item-desc">
+            Fresh ingredients, handpicked with love and precision.
+          </p>
+        </div>
+
+        <!-- Pillar 2: Create -->
+        <div class="experience-item">
+          <div class="experience-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M6 19H18M6 15H18M10 11C10 8 14 8 14 11M4 11C4 7 8 5 12 5C16 5 20 7 20 11C20 13 18 15 18 15H6C6 15 4 13 4 11Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="experience-item-title">CREATE</h3>
+          <p class="experience-item-desc">
+            Artistry in every dish crafted by our passionate chefs.
+          </p>
+        </div>
+
+        <!-- Pillar 3: Remember -->
+        <div class="experience-item">
+          <div class="experience-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M4 18H20M5 14H19C19 10 16 7 12 7C8 7 5 10 5 14ZM12 4V7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="experience-item-title">REMEMBER</h3>
+          <p class="experience-item-desc">
+            Moments that stay with you long after the last bite.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       4. SIGNATURE CREATIONS
+       ========================================================================= -->
+  <section class="signature-section" id="signature">
+    <div class="container">
+      <div class="signature-layout-grid">
+        
+        <!-- Left Editorial Description -->
+        <div class="signature-intro">
+          <span class="signature-eyebrow">SIGNATURE</span>
+          <h2 class="signature-title">CREATIONS</h2>
+          <p class="signature-desc">
+            Our chef's special picks, crafted to delight your senses.
+          </p>
+          <a href="menu.html" class="btn-outline">VIEW FULL MENU</a>
+        </div>
+
+        <!-- Right 4 Dishes Row -->
+        <div class="signature-cards-row">
+          
+          <!-- Dish 01 -->
+          <article class="signature-card">
+            <div class="signature-card-media">
+              <span class="signature-card-num">01</span>
+              <img 
+                src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?auto=format&fit=crop&w=600&q=80" 
+                alt="Truffle Pasta"
+              />
+            </div>
+            <h3 class="signature-card-name">Truffle Pasta</h3>
+            <p class="signature-card-desc">Handmade pasta / truffle oil / parmesan</p>
+            <div class="signature-card-footer">
+              <span class="signature-card-price">&#8377; 499</span>
+              <span class="diet-dot veg"></span>
+            </div>
+          </article>
+
+          <!-- Dish 02 -->
+          <article class="signature-card">
+            <div class="signature-card-media">
+              <span class="signature-card-num">02</span>
+              <img 
+                src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" 
+                alt="Lamb Ribs"
+              />
+            </div>
+            <h3 class="signature-card-name">Lamb Ribs</h3>
+            <p class="signature-card-desc">Slow cooked / herbs / red wine jus</p>
+            <div class="signature-card-footer">
+              <span class="signature-card-price">&#8377; 699</span>
+              <span class="diet-dot non-veg"></span>
+            </div>
+          </article>
+
+          <!-- Dish 03 -->
+          <article class="signature-card">
+            <div class="signature-card-media">
+              <span class="signature-card-num">03</span>
+              <img 
+                src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=600&q=80" 
+                alt="Seared Salmon"
+              />
+            </div>
+            <h3 class="signature-card-name">Seared Salmon</h3>
+            <p class="signature-card-desc">Norwegian salmon / butter sauce / asparagus</p>
+            <div class="signature-card-footer">
+              <span class="signature-card-price">&#8377; 599</span>
+              <span class="diet-dot non-veg"></span>
+            </div>
+          </article>
+
+          <!-- Dish 04 -->
+          <article class="signature-card">
+            <div class="signature-card-media">
+              <span class="signature-card-num">04</span>
+              <img 
+                src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80" 
+                alt="Chocolate Sphere"
+              />
+            </div>
+            <h3 class="signature-card-name">Chocolate Sphere</h3>
+            <p class="signature-card-desc">Dark chocolate / mousse / hazelnut</p>
+            <div class="signature-card-footer">
+              <span class="signature-card-price">&#8377; 349</span>
+              <span class="diet-dot veg"></span>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       5. TERROIR INGREDIENTS & CULINARY PHILOSOPHY
+       ========================================================================= -->
+  <section class="philosophy-section">
+    <div class="container text-center">
+      <span class="eyebrow-dash">TERROIR & PURITY</span>
+      <h2 class="section-heading" style="margin-top: 0.5rem;">
+        WE BELIEVE GREAT FOOD<br />
+        STARTS WITH GREAT <span class="text-gold">INGREDIENTS.</span>
+      </h2>
+      <p style="max-width: 600px; margin: 1rem auto 0; font-size: 0.95rem;">
+        Handpicked daily from organic micro-farms, century-old mountain groves, and sustainable coastal fisheries.
+      </p>
+
+      <div class="philosophy-grid">
+        
+        <div class="ingredient-card">
+          <h3 class="ingredient-card-name">Norcia Black Truffle</h3>
+          <span class="ingredient-card-origin">Umbria, Italy</span>
+          <p class="ingredient-card-note">Foraged sustainably in the winter oak forests of central Italy for deep, earthy aromatic richness.</p>
+        </div>
+
+        <div class="ingredient-card">
+          <h3 class="ingredient-card-name">24K Edible Gold</h3>
+          <span class="ingredient-card-origin">Florence, Italy</span>
+          <p class="ingredient-card-note">Certified artisanal purity pounded into whisper-thin gastronomic leaves for our signature desserts.</p>
+        </div>
+
+        <div class="ingredient-card">
+          <h3 class="ingredient-card-name">Kashmiri Organic Saffron</h3>
+          <span class="ingredient-card-origin">Pampore, Kashmir</span>
+          <p class="ingredient-card-note">GI Tagged AAA grade stigmas hand-harvested at dawn, imparting subtle golden fragrance to royal recipes.</p>
+        </div>
+
+        <div class="ingredient-card">
+          <h3 class="ingredient-card-name">First-Press Olive Oil</h3>
+          <span class="ingredient-card-origin">Crete, Greece</span>
+          <p class="ingredient-card-note">Cold extracted under 22°C from Koroneiki centenary olive groves for unmatched polyphenol clarity.</p>
+        </div>
+
+        <div class="ingredient-card">
+          <h3 class="ingredient-card-name">Wild Norwegian Salmon</h3>
+          <span class="ingredient-card-origin">Lofoten, Norway</span>
+          <p class="ingredient-card-note">Line-caught sustainable Arctic catch with rich, natural marbling and delicate ocean sweetness.</p>
+        </div>
+
+        <div class="ingredient-card">
+          <h3 class="ingredient-card-name">Aged Parmigiano Reggiano</h3>
+          <span class="ingredient-card-origin">Reggio Emilia, Italy</span>
+          <p class="ingredient-card-note">36-Month Reserve aged in mountain cellars for crystallized umami depth in every bite.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       6. TABLE RESERVATIONS
+       ========================================================================= -->
+  <section class="reservation-section" id="reservations">
+    <div class="container">
+      <div class="reservation-grid">
+        
+        <!-- Left Photo Frame -->
+        <div class="reservation-photo-frame">
+          <img 
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" 
+            alt="Aurum Dining Room Table" 
+          />
+        </div>
+
+        <!-- Right Form Pane -->
+        <div class="reservation-form-pane">
+          <span class="eyebrow-dash">RESERVATIONS</span>
+          <h2 class="reservation-title">
+            YOUR TABLE<br />
+            <span class="text-gold">IS WAITING</span>
+          </h2>
+          <p class="reservation-desc">
+            Book now and enjoy an unforgettable dining experience.
+          </p>
+
+          <!-- Single-line Horizontal Filter Bar -->
+          <form id="reservation-quick-form" onsubmit="event.preventDefault(); alert('Reservation received! Our concierge will confirm within 15 minutes.');">
+            <div class="res-bar-container">
+              
+              <div class="res-bar-field">
+                <label class="res-bar-label">DATE</label>
+                <input type="date" class="res-bar-input" value="2025-05-20" required />
+              </div>
+
+              <div class="res-bar-field">
+                <label class="res-bar-label">TIME</label>
+                <select class="res-bar-select">
+                  <option>7:30 PM</option>
+                  <option>8:00 PM</option>
+                  <option>8:30 PM</option>
+                  <option>9:00 PM</option>
+                </select>
+              </div>
+
+              <div class="res-bar-field">
+                <label class="res-bar-label">GUESTS</label>
+                <select class="res-bar-select">
+                  <option>2 People</option>
+                  <option>4 People</option>
+                  <option>6 People</option>
+                  <option>8+ People</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn-gold" style="height: 42px;">RESERVE TABLE</button>
+            </div>
+
+            <!-- Full-width WhatsApp Button -->
+            <a href="https://wa.me/919876543210?text=Hi%2C%20I%20would%20like%20to%20reserve%20a%20table%20at%20Aurum" target="_blank" rel="noopener" class="btn-whatsapp-full">
+              <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+              <span>RESERVE VIA WHATSAPP</span>
+            </a>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       7. OUR STORY & EXECUTIVE CHEF
+       ========================================================================= -->
+  <section class="story-section" id="story">
+    <div class="container">
+      <div class="story-triptych-grid">
+        
+        <!-- Left Story Text -->
+        <div class="story-text-pane">
+          <span class="eyebrow-dash">OUR STORY</span>
+          <h2 class="story-title">
+            A PASSION FOR<br />
+            <span class="text-gold">PERFECTION</span>
+          </h2>
+          <p class="story-desc">
+            Aurum was born from a simple belief — that great food has the power to bring people together. Every dish tells a story of heritage, creativity, and heart. Master Chef Alexandre Laurent merges classical European techniques with rare Asian botanicals.
+          </p>
+          <a href="about.html" class="btn-outline">READ OUR STORY</a>
+        </div>
+
+        <!-- Center Chef Photo with Play Button -->
+        <div class="story-chef-pane">
+          <img 
+            src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=800&q=80" 
+            alt="Chef Alexandre Laurent plating fine dining dish"
+          />
+          <button class="chef-play-btn" onclick="alert('Playing Chef Alexandre Laurent Documentary & Culinary Journey.');" aria-label="Play Story Video">
+            <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+          </button>
+        </div>
+
+        <!-- Right Architectural Watercolor Sketch -->
+        <div class="story-sketch-pane">
+          <img 
+            src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=800&q=80" 
+            alt="Aurum Restaurant Exterior Watercolor Sketch"
+          />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       8. PRIVATE DINING & BESPOKE SALONS
+       ========================================================================= -->
+  <section class="private-dining-section">
+    <div class="container">
+      <div class="text-center">
+        <span class="eyebrow-dash">EXCLUSIVE CELEBRATIONS</span>
+        <h2 class="section-heading">PRIVATE DINING & <span class="text-gold">BESPOKE SALONS</span></h2>
+        <p style="max-width: 580px; margin: 0.75rem auto 0;">
+          Intimate dining experiences curated for private family banquets, VIP corporate dinners, and romantic milestones.
+        </p>
+      </div>
+
+      <div class="private-dining-grid">
+        
+        <div class="private-room-card">
+          <div class="private-room-media">
+            <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=600&q=80" alt="The Sommelier Reserve Cellar" />
+          </div>
+          <div class="private-room-body">
+            <h3 class="private-room-title">The Grand Cellar Salon</h3>
+            <span class="private-room-capacity">Up to 12 Guests &bull; Private Sommelier</span>
+            <p class="private-room-desc">Dine surrounded by over 800 vintage reserves with personalized multi-course pairings.</p>
+            <a href="reservations.html" class="btn-outline" style="margin-top: auto;">Inquire Room</a>
+          </div>
+        </div>
+
+        <div class="private-room-card">
+          <div class="private-room-media">
+            <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=600&q=80" alt="Chef's Culinary Table" />
+          </div>
+          <div class="private-room-body">
+            <h3 class="private-room-title">The Chef's Atelier Table</h3>
+            <span class="private-room-capacity">Up to 8 Guests &bull; Live Plating</span>
+            <p class="private-room-desc">An immersive front-row dining experience with live plating demonstrations by Chef Alexandre.</p>
+            <a href="reservations.html" class="btn-outline" style="margin-top: auto;">Inquire Room</a>
+          </div>
+        </div>
+
+        <div class="private-room-card">
+          <div class="private-room-media">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Garden Terrace" />
+          </div>
+          <div class="private-room-body">
+            <h3 class="private-room-title">The Starlight Terrace</h3>
+            <span class="private-room-capacity">Up to 24 Guests &bull; Open-Air Canopy</span>
+            <p class="private-room-desc">Candlelit evening breeze under private botanical canopies for celebratory anniversaries.</p>
+            <a href="reservations.html" class="btn-outline" style="margin-top: auto;">Inquire Room</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       9. WHAT OUR GUESTS SAY & GALLERY
+       ========================================================================= -->
+  <section class="reviews-gallery-section">
+    <div class="container">
+      <div class="reviews-gallery-grid">
+        
+        <!-- Left Testimonials Pane -->
+        <div class="reviews-pane">
+          <span class="eyebrow-dash">WHAT OUR GUESTS SAY</span>
+          <div class="reviews-quote-icon">&ldquo;</div>
+          <p class="reviews-quote-text" id="active-review-text">
+            An unforgettable dining experience. Every dish felt thoughtfully crafted. The ambiance, the service, the flavors — perfect on.
+          </p>
+          <div class="reviews-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="reviews-author" id="active-review-author">&mdash; Neha Sharma</div>
+          
+          <div class="reviews-controls">
+            <span class="reviews-counter" id="reviews-counter-display">01 / 04</span>
+            <button class="reviews-nav-btn" id="review-prev-btn" aria-label="Previous review">&larr;</button>
+            <button class="reviews-nav-btn" id="review-next-btn" aria-label="Next review">&rarr;</button>
+          </div>
+        </div>
+
+        <!-- Right 4 Gallery Images Row -->
+        <div class="gallery-strip-row">
+          <div class="gallery-strip-item">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Restaurant Interior" />
+          </div>
+          <div class="gallery-strip-item">
+            <img src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?auto=format&fit=crop&w=600&q=80" alt="Gourmet Pasta Plating" />
+          </div>
+          <div class="gallery-strip-item">
+            <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80" alt="Berry Panna Cotta Dessert" />
+          </div>
+          <div class="gallery-strip-item">
+            <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=600&q=80" alt="Sunlit Dining Room" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       10. FREQUENTLY ASKED QUESTIONS (FAQ ACCORDION)
+       ========================================================================= -->
+  <section class="faq-section">
+    <div class="container">
+      <div class="text-center">
+        <span class="eyebrow-dash">GUEST ASSISTANCE</span>
+        <h2 class="section-heading">FREQUENTLY ASKED <span class="text-gold">QUESTIONS</span></h2>
+      </div>
+
+      <div class="faq-accordion-wrap">
+        
+        <div class="faq-item active">
+          <button type="button" class="faq-question-btn">
+            <span>What is the dress code at Aurum Fine Dining?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            We adhere to an elegant smart casual dress code. We kindly request our guests refrain from wearing athletic sportswear, flip-flops, or beachwear to maintain our sanctuary atmosphere.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question-btn">
+            <span>Do you accommodate vegetarian, vegan, and gluten-free diets?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Yes, our culinary team curates dedicated multi-course vegetarian, vegan, and gluten-free tasting menus. Please specify your dietary preferences when making your reservation.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question-btn">
+            <span>Is complimentary valet parking available?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Yes, complimentary valet parking is provided at our main promenade entrance for all dining guests throughout lunch and dinner hours.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question-btn">
+            <span>How far in advance should I reserve a table?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            We recommend reserving 3 to 7 days in advance for weekend dinners and 2 weeks in advance for Private Salon bookings or special celebratory tasting menus.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       11. FIND US, MAP & CONNECT WITH US
+       ========================================================================= -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="contact-3col-grid">
+        
+        <!-- Left: Find Us -->
+        <div class="contact-info-col">
+          <h3 class="contact-info-title">FIND US</h3>
+          
+          <div class="contact-info-row">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span>123, Culinary Street,<br />Foodie City, India</span>
+          </div>
+
+          <div class="contact-info-row">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>+91 98765 43210</span>
+          </div>
+
+          <div class="contact-info-row">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <span>hello@aurum.com</span>
+          </div>
+
+          <div class="contact-info-row">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            <span>Mon - Thu &nbsp; 11:30 AM – 10:30 PM<br />Fri – Sun &nbsp; 11:30 AM – 11:30 PM</span>
+          </div>
+        </div>
+
+        <!-- Center: Map Graphic Frame -->
+        <div class="contact-map-col">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.347348937812!2d78.3728!3d17.4399!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDI2JzIzLjYiTiA3OMKwMjInMjIuMSJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" 
+            title="Location Map" 
+            loading="lazy">
+          </iframe>
+        </div>
+
+        <!-- Right: Connect With Us -->
+        <div class="contact-connect-col">
+          <span class="eyebrow-dash">CONNECT WITH US</span>
+          
+          <div class="contact-social-row">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-circle-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="social-circle-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="social-circle-btn" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+            </a>
+          </div>
+
+          <a href="https://maps.google.com/?q=Aurum+Fine+Dining" target="_blank" rel="noopener" class="btn-outline contact-connect-btn">
+            GET DIRECTIONS
+          </a>
+          <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="btn-outline contact-connect-btn">
+            WHATSAPP US
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       12. FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      
+      <div class="footer-top-grid">
+        
+        <!-- Left: Logo & Tagline -->
+        <div class="footer-logo-wrap">
+          <div class="brand-logo-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2C11.5 5 9 8 6 9C9 10 11.5 13 12 16C12.5 13 15 10 18 9C15 8 12.5 5 12 2Z" fill="#B58A38"/>
+            </svg>
+          </div>
+          <span class="brand-logo-text" style="font-size: 1.2rem; margin-top: 4px;">AURUM</span>
+          <span class="brand-logo-sub">FINE DINING</span>
+
+          <p class="footer-tagline">
+            GOOD FOOD.<br />
+            GOOD MOOD.<br />
+            GREAT MEMORIES.
+          </p>
+        </div>
+
+        <!-- Center: Quick Links -->
+        <div>
+          <h4 class="footer-col-header">QUICK LINKS</h4>
+          <div class="footer-links-grid">
+            <ul class="footer-menu-list">
+              <li><a href="index.html" class="footer-menu-link">Home</a></li>
+              <li><a href="menu.html" class="footer-menu-link">Menu</a></li>
+              <li><a href="about.html" class="footer-menu-link">Our Story</a></li>
+              <li><a href="#experience" class="footer-menu-link">Experience</a></li>
+            </ul>
+            <ul class="footer-menu-list">
+              <li><a href="reservations.html" class="footer-menu-link">Reservations</a></li>
+              <li><a href="contact.html" class="footer-menu-link">Contact</a></li>
+              <li><a href="index.html#gallery" class="footer-menu-link">Gallery</a></li>
+              <li><a href="reservations.html" class="footer-menu-link">Events</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right: Newsletter -->
+        <div class="footer-newsletter-wrap">
+          <h4 class="footer-col-header">NEWSLETTER</h4>
+          <p>Subscribe for updates & exclusive offers.</p>
+          <form class="newsletter-form-row" onsubmit="event.preventDefault(); alert('Subscribed to Aurum Chronicle newsletter.');">
+            <input type="email" class="newsletter-input" placeholder="Enter your email" required />
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe">&#8594;</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-bottom-row">
+        &copy; 2025 Aurum Fine Dining. All rights reserved.
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Action Bar (Smartphones) -->
+  <nav class="mobile-bottom-bar" aria-label="Quick Actions">
+    <div class="mobile-bottom-bar-inner">
+      <a href="index.html" class="mobile-bottom-btn active">
+        <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        <span>Home</span>
+      </a>
+      <a href="menu.html" class="mobile-bottom-btn">
+        <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+        <span>Menu</span>
+      </a>
+      <a href="reservations.html" class="mobile-bottom-btn btn-gold-mobile">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+        <span>Reserve</span>
+      </a>
+      <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="mobile-bottom-btn">
+        <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Floating Scroll To Top Button -->
+  <a href="#" class="scroll-top-btn" aria-label="Scroll to top">&#8593;</a>
+
+  <!-- Script for FAQ, Testimonial, and App features -->
+  <script type="module" src="js/app.js"></script>
+  <script>
+    // FAQ Accordion
+    document.querySelectorAll('.faq-question-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const wasActive = item.classList.contains('active');
+        document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('active'));
+        if (!wasActive) {
+          item.classList.add('active');
+        }
+      });
+    });
+
+    // Testimonial Carousel
+    const reviews = [
+      {
+        quote: "An unforgettable dining experience. Every dish felt thoughtfully crafted. The ambiance, the service, the flavors — perfect on.",
+        author: "— Neha Sharma"
+      },
+      {
+        quote: "The truffle pasta and gold leaf chocolate sphere were beyond culinary imagination. World-class European gastronomy in Hyderabad.",
+        author: "— Vikramaditya Rao"
+      },
+      {
+        quote: "Dining in the Grand Cellar Salon was an extraordinary journey. The sommelier wine pairings were exceptionally curated.",
+        author: "— Claire Dupont"
+      },
+      {
+        quote: "From the delicate amuse-bouche to the dessert alchemy, Aurum redefined luxury fine dining for our anniversary.",
+        author: "— Rohan & Ananya Mehta"
+      }
+    ];
+
+    let currentReview = 0;
+    const reviewText = document.getElementById('active-review-text');
+    const reviewAuthor = document.getElementById('active-review-author');
+    const reviewCounter = document.getElementById('reviews-counter-display');
+    const prevBtn = document.getElementById('review-prev-btn');
+    const nextBtn = document.getElementById('review-next-btn');
+
+    function updateReview(idx) {
+      if (reviewText) reviewText.textContent = reviews[idx].quote;
+      if (reviewAuthor) reviewAuthor.textContent = reviews[idx].author;
+      if (reviewCounter) reviewCounter.textContent = `0${idx + 1} / 04`;
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener('click', () => {
+        currentReview = (currentReview + 1) % reviews.length;
+        updateReview(currentReview);
+      });
+    }
+
+    if (prevBtn) {
+      prevBtn.addEventListener('click', () => {
+        currentReview = (currentReview - 1 + reviews.length) % reviews.length;
+        updateReview(currentReview);
+      });
+    }
+  </script>
+
+</body>
+</html>
